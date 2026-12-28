@@ -185,24 +185,9 @@ const sidebars: SidebarsConfig = {
       },
       {
         "type": "category",
-        "label": "Whaleal Account",
-        "collapsed": true,
-        "items": [
-          "zh/whaleal-account/oauth2/oauth2",
-          "zh/whaleal-account/user-manual/login",
-          "zh/whaleal-account/user-manual/register",
-          "zh/whaleal-account/user-manual/password-reset",
-          "zh/whaleal-account/user-manual/client",
-          "zh/whaleal-account/user-manual/organization",
-          "zh/whaleal-account/user-manual/user-info"
-        ]
-      },
-      {
-        "type": "category",
         "label": "补充文档",
         "collapsed": true,
         "items": [
-          "zh/whaleal-account/readme",
           "zh/whaleal-jinmu-message-sender/buyNumForVonage",
           "zh/whaleal-jinmu-message-sender/index",
           "zh/whaleal-jinmu-message-sender/module/api-bak",
