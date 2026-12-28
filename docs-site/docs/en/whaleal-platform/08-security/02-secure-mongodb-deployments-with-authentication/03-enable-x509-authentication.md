@@ -20,7 +20,7 @@ These procedures describe how to configure and enable CA Certificate authenticat
 
 2. Select the **Cluster Name** you want to configure.
 
-       ![03-EnableX509Authentication](../../../images/whaleal-platform/08-security/03-enable-x509-authentication.png)
+      ![03-EnableX509Authentication](../../../images/whaleal-platform/08-security/03-enable-x509-authentication.png)
 
 3. Click **Safety Management**
 

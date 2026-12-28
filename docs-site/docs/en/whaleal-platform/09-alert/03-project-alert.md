@@ -55,7 +55,7 @@ After the configuration is complete, click Alert Setting in the left navigation 
 
 2. Click the three dots in the upper right corner of the group.
 
-       ![image-20240628171055358](../../images/whaleal-platform/09-alert/ding-setting.png)
+      ![image-20240628171055358](../../images/whaleal-platform/09-alert/ding-setting.png)
 
 3. Add a bot
 

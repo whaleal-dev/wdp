@@ -139,45 +139,6 @@ const sidebars: SidebarsConfig = {
       },
       {
         "type": "category",
-        "label": "Document Data Transfer",
-        "collapsed": true,
-        "items": [
-          "zh/document-data-transfer/index",
-          {
-            "type": "category",
-            "label": "概述",
-            "collapsed": true,
-            "items": [
-              "zh/document-data-transfer/introduction/architecture",
-              "zh/document-data-transfer/introduction/customer-case"
-            ]
-          },
-          {
-            "type": "category",
-            "label": "安装",
-            "collapsed": true,
-            "items": [
-              "zh/document-data-transfer/install/requirement",
-              "zh/document-data-transfer/install/installation",
-              "zh/document-data-transfer/install/quick-start",
-              "zh/document-data-transfer/install/configuring"
-            ]
-          },
-          {
-            "type": "category",
-            "label": "用例",
-            "collapsed": true,
-            "items": [
-              "zh/document-data-transfer/use-case/functional-test",
-              "zh/document-data-transfer/use-case/full-test",
-              "zh/document-data-transfer/use-case/real-time-test",
-              "zh/document-data-transfer/use-case/mongodb-version"
-            ]
-          }
-        ]
-      },
-      {
-        "type": "category",
         "label": "Whaleal Messaging",
         "collapsed": true,
         "items": [
@@ -648,45 +609,6 @@ const sidebars: SidebarsConfig = {
               "en/whaleal-data/use-case/warm-job-demo",
               "en/whaleal-data/use-case/cold-work-demo",
               "en/whaleal-data/use-case/s3-job-demo"
-            ]
-          }
-        ]
-      },
-      {
-        "type": "category",
-        "label": "Document Data Transfer",
-        "collapsed": true,
-        "items": [
-          "en/document-data-transfer/index",
-          {
-            "type": "category",
-            "label": "Overview",
-            "collapsed": true,
-            "items": [
-              "en/document-data-transfer/introduction/architecture",
-              "en/document-data-transfer/introduction/customer-case"
-            ]
-          },
-          {
-            "type": "category",
-            "label": "Install",
-            "collapsed": true,
-            "items": [
-              "en/document-data-transfer/install/requirement",
-              "en/document-data-transfer/install/installation",
-              "en/document-data-transfer/install/quick-start",
-              "en/document-data-transfer/install/configuring"
-            ]
-          },
-          {
-            "type": "category",
-            "label": "Use Case",
-            "collapsed": true,
-            "items": [
-              "en/document-data-transfer/use-case/functional-test",
-              "en/document-data-transfer/use-case/full-test",
-              "en/document-data-transfer/use-case/real-time-test",
-              "en/document-data-transfer/use-case/mongodb-version"
             ]
           }
         ]

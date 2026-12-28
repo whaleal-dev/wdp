@@ -15,9 +15,9 @@ const quickRoutes = [
     to: '/docs/zh/whaleal-data/',
   },
   {
-    title: 'Document Data Transfer',
-    description: '文档数据传输的配置与使用说明。',
-    to: '/docs/zh/document-data-transfer/',
+    title: 'mongo-sync（原 DDT）',
+    description: 'MongoDB 全量与增量同步手册，已合并至 mongo-sync 独立文档站。',
+    href: 'https://docs.whaleal.com/mongo-sync/',
   },
   {
     title: 'Whaleal Messaging',
@@ -64,12 +64,19 @@ function QuickNavigation() {
           中文技术文档为主，覆盖安装部署、配置管理、消息发送与支持运维。
         </p>
         <div className={styles.quickRouteGrid}>
-          {quickRoutes.map((route) => (
-            <Link className={styles.quickRoute} key={route.to} to={route.to}>
-              <Heading as="h3">{route.title}</Heading>
-              <p>{route.description}</p>
-            </Link>
-          ))}
+          {quickRoutes.map((route) =>
+            'href' in route ? (
+              <a className={styles.quickRoute} key={route.href} href={route.href}>
+                <Heading as="h3">{route.title}</Heading>
+                <p>{route.description}</p>
+              </a>
+            ) : (
+              <Link className={styles.quickRoute} key={route.to} to={route.to}>
+                <Heading as="h3">{route.title}</Heading>
+                <p>{route.description}</p>
+              </Link>
+            ),
+          )}
         </div>
       </div>
     </section>
