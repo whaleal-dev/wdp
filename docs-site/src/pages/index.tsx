@@ -12,22 +12,12 @@ const quickRoutes = [
   {
     title: 'Whaleal Data',
     description: '安装部署、数据源配置、任务调度与运维手册。',
-    to: '/docs/zh/whaleal-data/',
+    to: '/docs/whaleal-data/',
   },
   {
     title: 'mongo-sync（原 DDT）',
     description: 'MongoDB 全量与增量同步手册，已合并至 mongo-sync 独立文档站。',
     href: 'https://docs.whaleal.com/mongo-sync/',
-  },
-  {
-    title: 'Whaleal Messaging',
-    description: '平台发信与 API 发信快速开始。',
-    to: '/docs/zh/whaleal-messaging/quick-start-platform',
-  },
-  {
-    title: 'Whaleal Support',
-    description: '支持工作台相关文档与账户认证说明。',
-    to: '/docs/zh/whaleal-support/',
   },
 ];
 
@@ -41,12 +31,14 @@ function HomepageHeader() {
         </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <div className={styles.buttons}>
-          <Link className="button button--secondary button--lg" to="/docs/zh/">
+          <Link className="button button--secondary button--lg" to="/docs/whaleal-data/">
             开始阅读中文手册
           </Link>
-          <Link className="button button--outline button--secondary button--lg" to="/docs/en/">
+          <a
+            className="button button--outline button--secondary button--lg"
+            href="/wdp/en/docs/whaleal-data/">
             English Docs
-          </Link>
+          </a>
         </div>
       </div>
     </header>
@@ -61,7 +53,7 @@ function QuickNavigation() {
           按产品进入
         </Heading>
         <p className={styles.quickRoutesIntro}>
-          中文技术文档为主，覆盖安装部署、配置管理、消息发送与支持运维。
+          覆盖 Whaleal Data 的安装部署、配置管理与运维手册。
         </p>
         <div className={styles.quickRouteGrid}>
           {quickRoutes.map((route) =>
@@ -88,7 +80,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={siteConfig.title}
-      description="Whaleal Data Platform（WDP）文档子站：数据平台安装部署、使用手册、消息平台与支持运维。">
+      description="Whaleal Data Platform（WDP）文档子站：数据平台安装部署、使用手册与运维排障。">
       <Head><title>WDP · Whaleal Data Platform 文档中心</title></Head>
       <HomepageHeader />
       <main>

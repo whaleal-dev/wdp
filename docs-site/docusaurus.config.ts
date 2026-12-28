@@ -21,7 +21,7 @@ const config: Config = {
         name: 'WDP · Whaleal Data Platform 文档中心',
         url: 'https://docs.whaleal.com/wdp/',
         inLanguage: 'zh-CN',
-        description: 'Whaleal Data Platform（WDP）文档子站：数据平台安装部署、使用手册、消息平台与运维排障。',
+        description: 'Whaleal Data Platform（WDP）文档子站：数据平台安装部署、使用手册与运维排障。',
       }),
     },
     {
@@ -56,7 +56,11 @@ s.parentNode.insertBefore(hm, s);
   },
   i18n: {
     defaultLocale: 'zh-Hans',
-    locales: ['zh-Hans'],
+    locales: ['zh-Hans', 'en'],
+    localeConfigs: {
+      'zh-Hans': {label: '简体中文', htmlLang: 'zh-CN'},
+      en: {label: 'English', htmlLang: 'en'},
+    },
   },
   presets: [
     [
@@ -102,7 +106,7 @@ s.parentNode.insertBefore(hm, s);
       },
       items: [
         {type: 'search', position: 'right'},
-        {type: 'html', value: 'locale-switcher', position: 'right'},
+        {type: 'localeDropdown', position: 'right'},
         {href: 'https://www.whaleal.com', label: '官网', position: 'right'},
         {href: 'https://console.whaleal.com', label: '控制台', position: 'right'},
       ],
@@ -113,8 +117,8 @@ s.parentNode.insertBefore(hm, s);
         {
           title: '文档',
           items: [
-            {label: '中文手册', to: '/docs/zh/'},
-            {label: 'English Docs', to: '/docs/en/'},
+            {label: '中文手册', href: 'https://docs.whaleal.com/wdp/docs/whaleal-data/'},
+            {label: 'English Docs', href: 'https://docs.whaleal.com/wdp/en/docs/whaleal-data/'},
             {label: '文档中心', href: 'https://docs.whaleal.com'},
           ],
         },
