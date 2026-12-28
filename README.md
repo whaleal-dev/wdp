@@ -1,29 +1,38 @@
-# docs.whaleal.com
+# Whaleal 文档站（wap）
 
-## licensing  whaleal 项目相关协议地址 
+本仓库维护 `https://docs.whaleal.com/wap/` 文档子站点，由 Docusaurus 构建并自动发布，以中文技术文档为主。
 
-https://docs.whaleal.com/licensing/GNU_LESSER_GENERAL_PUBLIC_LICENSE_Version_2.1   
+## 站点入口
 
-https://docs.whaleal.com/licensing/Apache_License_Version_2.0  
+- 文档中心：https://docs.whaleal.com
+- 中文手册：https://docs.whaleal.com/wap/docs/zh/
+- English Docs：https://docs.whaleal.com/wap/docs/en/
+- Whaleal 主站：https://www.whaleal.com
+- 控制台：https://console.whaleal.com
 
-https://docs.whaleal.com/licensing/BSD  
+## 目录结构
 
-https://docs.whaleal.com/licensing/GNU_GENERAL_PUBLIC_LICENSE_Version_3  
+| 路径 | 说明 |
+| --- | --- |
+| `docs-site/docs/zh/` | 中文文档源码 |
+| `docs-site/docs/en/` | 英文文档源码 |
+| `docs-site/docusaurus.config.ts` | Docusaurus 站点配置 |
+| `docs-site/sidebars.ts` | 中英文侧边栏 |
+| `docs-site/src/` `docs-site/static/` | 页面、样式与静态资源 |
+| `.github/workflows/docs-pages.yml` | 构建并发布到 GitHub Pages |
+| `LICENSE` | Apache License 2.0 |
 
-https://docs.whaleal.com/licensing/MIT_LICENSE  
+## 本地构建
 
-https://docs.whaleal.com/licensing/Server_Side_Public_License_VERSION_1  
+```bash
+cd docs-site
+npm ci
+npm run typecheck
+npm run build
+```
 
-https://docs.whaleal.com/licensing/
+构建输出写入 `docs-site/build/`（已在 `.gitignore` 中忽略）。推送 `main` 后由 `docs-pages.yml` 自动构建并发布到 `https://docs.whaleal.com/wap/`。
 
+## 许可
 
-##  相关logo 资料  
-
-预览图 及地址  
-![](https://docs.whaleal.com/images/logo1.png)  
-![](https://docs.whaleal.com/images/logo2.png)  
-![](https://docs.whaleal.com/images/logo3.png)  
-
-
-## 相关项目文档  
-[project](https://docs.whaleal.com/project)  
+本项目依据 Apache License 2.0 发布，详见 [LICENSE](./LICENSE)。

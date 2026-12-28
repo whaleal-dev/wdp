@@ -1,0 +1,142 @@
+import {themes as prismThemes} from 'prism-react-renderer';
+import type {Config} from '@docusaurus/types';
+import type * as Preset from '@docusaurus/preset-classic';
+
+/** 公开文档子站：https://docs.whaleal.com/wap/ */
+const siteUrl = process.env.DOCS_SITE_URL ?? 'https://docs.whaleal.com';
+const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/wap/';
+
+const config: Config = {
+  title: 'Whaleal 文档',
+  tagline: 'Whaleal 产品安装、配置与使用手册',
+  favicon: 'img/favicon.png',
+  future: {v4: true},
+  headTags: [
+    {
+      tagName: 'script',
+      attributes: {type: 'application/ld+json'},
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: 'Whaleal 文档中心',
+        url: 'https://docs.whaleal.com/wap/',
+        inLanguage: 'zh-CN',
+        description: 'Whaleal 产品文档子站：数据平台安装部署、使用手册、消息平台与运维排障。',
+      }),
+    },
+    {
+      // 百度统计（docs.whaleal.com 站点）：docs 域各站共用同一 ID。
+      tagName: 'script',
+      attributes: {},
+      innerHTML: `var _hmt = _hmt || [];
+if (location.hostname === 'docs.whaleal.com') {
+(function() {
+var hm = document.createElement("script");
+hm.src = "https://hm.baidu.com/hm.js?a592df7e4a0c989182fad01e4332e365";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(hm, s);
+})();
+}`,
+    },
+  ],
+  url: siteUrl,
+  baseUrl: siteBaseUrl,
+  organizationName: 'whaleal-dev',
+  projectName: 'wap',
+  clientModules: [
+    require.resolve('./src/client/analytics.ts'),
+    require.resolve('./src/client/baidu-tongji.ts'),
+  ],
+  onBrokenLinks: 'throw',
+  markdown: {
+    format: 'md',
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
+  i18n: {
+    defaultLocale: 'zh-Hans',
+    locales: ['zh-Hans'],
+  },
+  presets: [
+    [
+      'classic',
+      {
+        docs: {
+          routeBasePath: 'docs',
+          sidebarPath: './sidebars.ts',
+          // 旧文档目录带 01-/02- 排序前缀，保留原路径作为 doc id，避免与 mkdocs nav 映射错位。
+          numberPrefixParser: false,
+        },
+        blog: false,
+        theme: {
+          customCss: './src/css/custom.css',
+        },
+        sitemap: {
+          ignorePatterns: ['**/search'],
+        },
+      } satisfies Preset.Options,
+    ],
+  ],
+  themes: [
+    [
+      require.resolve('@easyops-cn/docusaurus-search-local'),
+      {
+        hashed: true,
+        language: ['zh', 'en'],
+        indexDocs: true,
+        indexBlog: false,
+        docsRouteBasePath: 'docs',
+        searchResultLimits: 10,
+        searchResultContextMaxLength: 80,
+      },
+    ],
+  ],
+  themeConfig: {
+    image: 'https://docs.whaleal.com/img/social-card.svg',
+    navbar: {
+      title: 'Whaleal Docs',
+      logo: {
+        alt: 'Whaleal',
+        src: 'img/logo.svg',
+      },
+      items: [
+        {type: 'doc', docId: 'zh/index', position: 'left', label: '中文手册'},
+        {type: 'doc', docId: 'en/index', position: 'left', label: 'English Docs'},
+        {type: 'search', position: 'right'},
+        {href: 'https://www.whaleal.com', label: '官网', position: 'right'},
+        {href: 'https://console.whaleal.com', label: '控制台', position: 'right'},
+      ],
+    },
+    footer: {
+      style: 'dark',
+      links: [
+        {
+          title: '文档',
+          items: [
+            {label: '中文手册', to: '/docs/zh/'},
+            {label: 'English Docs', to: '/docs/en/'},
+            {label: '文档中心', href: 'https://docs.whaleal.com'},
+          ],
+        },
+        {
+          title: 'Whaleal 站点',
+          items: [
+            {label: '官网', href: 'https://www.whaleal.com'},
+            {label: '控制台', href: 'https://console.whaleal.com'},
+            {label: 'Whaleal Support', href: 'https://support.whaleal.com'},
+            {label: '账户管理端', href: 'https://account.whaleal.com'},
+          ],
+        },
+      ],
+      copyright: `Copyright (c) ${new Date().getFullYear()} Whaleal. All rights reserved.`,
+    },
+    prism: {
+      theme: prismThemes.github,
+      darkTheme: prismThemes.dracula,
+      additionalLanguages: ['java', 'bash', 'json', 'properties', 'sql', 'yaml'],
+    },
+  } satisfies Preset.ThemeConfig,
+};
+
+export default config;
