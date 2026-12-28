@@ -174,24 +174,6 @@ const sidebars: SidebarsConfig = {
           "zh/whaleal-support/user-manual/notification",
           "zh/whaleal-support/user-manual/address-list"
         ]
-      },
-      {
-        "type": "category",
-        "label": "补充文档",
-        "collapsed": true,
-        "items": [
-          "zh/whaleal-jinmu-message-sender/buyNumForVonage",
-          "zh/whaleal-jinmu-message-sender/index",
-          "zh/whaleal-jinmu-message-sender/module/api-bak",
-          "zh/whaleal-jinmu-message-sender/module/balance-transfer",
-          "zh/whaleal-jinmu-message-sender/module/configure",
-          "zh/whaleal-jinmu-message-sender/module/information",
-          "zh/whaleal-jinmu-message-sender/module/module",
-          "zh/whaleal-jinmu-message-sender/module/open-account",
-          "zh/whaleal-jinmu-message-sender/platform-layout-introduction",
-          "zh/whaleal-jinmu-message-sender/platform-overview",
-          "zh/whaleal-jinmu-message-sender/work"
-        ]
       }
     ]
   },
