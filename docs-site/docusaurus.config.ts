@@ -101,9 +101,8 @@ s.parentNode.insertBefore(hm, s);
         src: 'img/logo.svg',
       },
       items: [
-        {type: 'doc', docId: 'zh/index', position: 'left', label: '中文手册'},
-        {type: 'doc', docId: 'en/index', position: 'left', label: 'English Docs'},
         {type: 'search', position: 'right'},
+        {type: 'html', value: 'locale-switcher', position: 'right'},
         {href: 'https://www.whaleal.com', label: '官网', position: 'right'},
         {href: 'https://console.whaleal.com', label: '控制台', position: 'right'},
       ],
