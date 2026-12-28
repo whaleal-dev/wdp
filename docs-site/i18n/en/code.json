@@ -1,0 +1,35 @@
+{
+  "homepage.title": {
+    "message": "WDP · Whaleal Data Platform Docs"
+  },
+  "homepage.subtitle": {
+    "message": "Installation, configuration, and usage manuals for Whaleal Data Platform"
+  },
+  "homepage.startChinese": {
+    "message": "Read Chinese manual"
+  },
+  "homepage.englishDocs": {
+    "message": "English Docs"
+  },
+  "homepage.browseTitle": {
+    "message": "Browse by product"
+  },
+  "homepage.browseIntro": {
+    "message": "Installation, configuration, and operations manuals for Whaleal Data."
+  },
+  "homepage.route.whalealData.title": {
+    "message": "Whaleal Data"
+  },
+  "homepage.route.whalealData.description": {
+    "message": "Installation, data source configuration, job scheduling, and operations manuals."
+  },
+  "homepage.route.mongoSync.title": {
+    "message": "mongo-sync (formerly DDT)"
+  },
+  "homepage.route.mongoSync.description": {
+    "message": "MongoDB full and incremental sync manual, merged into the mongo-sync docs site."
+  },
+  "homepage.description": {
+    "message": "WDP docs: Whaleal Data Platform installation, configuration, and operations guides."
+  }
+}

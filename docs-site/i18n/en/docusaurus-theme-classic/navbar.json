@@ -1,0 +1,18 @@
+{
+  "title": {
+    "message": "WDP · Whaleal Data Platform",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Whaleal",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.官网": {
+    "message": "Website",
+    "description": "Navbar item with label 官网"
+  },
+  "item.label.控制台": {
+    "message": "Console",
+    "description": "Navbar item with label 控制台"
+  }
+}
