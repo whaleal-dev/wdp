@@ -199,28 +199,6 @@ const sidebars: SidebarsConfig = {
       },
       {
         "type": "category",
-        "label": "Mars",
-        "collapsed": true,
-        "items": [
-          "zh/mars/entity",
-          "zh/mars/native",
-          "zh/mars/spring",
-          "zh/mars/aggregation",
-          "zh/mars/change-stream",
-          "zh/mars/command",
-          "zh/mars/crud",
-          "zh/mars/function",
-          "zh/mars/grid-file-system",
-          "zh/mars/indexes",
-          "zh/mars/log",
-          "zh/mars/monitor",
-          "zh/mars/transaction",
-          "zh/mars/performance",
-          "zh/mars/question-answer"
-        ]
-      },
-      {
-        "type": "category",
         "label": "补充文档",
         "collapsed": true,
         "items": [
