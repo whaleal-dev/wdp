@@ -2,13 +2,13 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
-/** 公开文档子站：https://docs.whaleal.com/wap/ */
+/** 公开文档子站：https://docs.whaleal.com/wdp/ */
 const siteUrl = process.env.DOCS_SITE_URL ?? 'https://docs.whaleal.com';
-const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/wap/';
+const siteBaseUrl = process.env.DOCS_SITE_BASE_URL ?? '/wdp/';
 
 const config: Config = {
-  title: 'Whaleal 文档',
-  tagline: 'Whaleal 产品安装、配置与使用手册',
+  title: 'WDP · Whaleal Data Platform',
+  tagline: 'Whaleal Data Platform 安装、配置与使用手册',
   favicon: 'img/favicon.png',
   future: {v4: true},
   headTags: [
@@ -18,10 +18,10 @@ const config: Config = {
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'WebSite',
-        name: 'Whaleal 文档中心',
-        url: 'https://docs.whaleal.com/wap/',
+        name: 'WDP · Whaleal Data Platform 文档中心',
+        url: 'https://docs.whaleal.com/wdp/',
         inLanguage: 'zh-CN',
-        description: 'Whaleal 产品文档子站：数据平台安装部署、使用手册、消息平台与运维排障。',
+        description: 'Whaleal Data Platform（WDP）文档子站：数据平台安装部署、使用手册、消息平台与运维排障。',
       }),
     },
     {
@@ -42,7 +42,7 @@ s.parentNode.insertBefore(hm, s);
   url: siteUrl,
   baseUrl: siteBaseUrl,
   organizationName: 'whaleal-dev',
-  projectName: 'wap',
+  projectName: 'wdp',
   clientModules: [
     require.resolve('./src/client/analytics.ts'),
     require.resolve('./src/client/baidu-tongji.ts'),
@@ -95,7 +95,7 @@ s.parentNode.insertBefore(hm, s);
   themeConfig: {
     image: 'https://docs.whaleal.com/img/social-card.svg',
     navbar: {
-      title: 'Whaleal Docs',
+      title: 'WDP · Whaleal Data Platform',
       logo: {
         alt: 'Whaleal',
         src: 'img/logo.svg',

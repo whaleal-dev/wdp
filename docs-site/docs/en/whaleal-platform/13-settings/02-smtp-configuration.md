@@ -1,6 +1,6 @@
 # Configure SMTP
 
-Configure SMTP to send emails, which is used to send warning information of the WAP platform. Only after the server is configured can the warning emails be sent to users. The following describes how to configure SMTP in the environment
+Configure SMTP to send emails, which is used to send warning information of the WDP platform. Only after the server is configured can the warning emails be sent to users. The following describes how to configure SMTP in the environment
 
 ## View SMTP Configuration
 

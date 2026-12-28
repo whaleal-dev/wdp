@@ -1,6 +1,6 @@
 # Account Configuration
 
-Account configuration: users can configure whether the WAP account receives system alart notifications. In addition, users can also set the time zone
+Account configuration: users can configure whether the WDP account receives system alart notifications. In addition, users can also set the time zone
 
 
 

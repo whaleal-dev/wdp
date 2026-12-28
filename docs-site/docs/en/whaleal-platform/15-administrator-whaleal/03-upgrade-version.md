@@ -1,8 +1,8 @@
 # Upgrade Version
 
-The WAP platform will regularly release new versions to update problems discovered therein and add new functions.
+The WDP platform will regularly release new versions to update problems discovered therein and add new functions.
 
-When there is a new version that can be updated, you can follow the following steps to upgrade the WAP platform version.
+When there is a new version that can be updated, you can follow the following steps to upgrade the WDP platform version.
 
 
 
@@ -141,13 +141,13 @@ Update data operations:
 
 
 
-#### Whaleal Platform Updates
+#### Whaleal Data Platform Updates
 
 Make sure the prerequisites are correct and then perform the following actions:
 
 1. Terminate current Java process
 
-   Termination of WAP-related services
+   Termination of WDP-related services
 
    ```
    ps -ef|  grep java
@@ -234,7 +234,7 @@ Before updating the Agent, confirm that the jdk version on all the servers where
 
 Automatically update agent services.
 
-1. Find the whal-token value on the WAP platform
+1. Find the whal-token value on the WDP platform
 
    ![15-token](../../images/whaleal-platform/15-administrator-whaleal/15-token.png)
 
@@ -242,7 +242,7 @@ Automatically update agent services.
 
    ![16-url](../../images/whaleal-platform/15-administrator-whaleal/16-url.png)
 
-3. Calling interfaces on WAP platform
+3. Calling interfaces on WDP platform
 
    ```
    curl -H whaleal-token:"whaleal_token"  http://url:8080/api/server/agent/updateAgentJar
@@ -270,7 +270,7 @@ Check whether the EC2 host and MongoDB cluster status are normal after the updat
 
 ## Version fallback
 
-### Whaleal Platform fallback
+### Whaleal Data Platform fallback
 
 1. Delete newly downloaded media pack
 
@@ -284,7 +284,7 @@ Check whether the EC2 host and MongoDB cluster status are normal after the updat
    ps -ef|  grep java
    ```
 
-   Termination of WAP-related services
+   Termination of WDP-related services
 
 3. Update old wap service media pack
 
@@ -377,7 +377,7 @@ Check whether the EC2 host and MongoDB cluster status are normal after the updat
 
 ## Upgrade Version on Marketplace
 
-1. Use the Setting tab of the WAP page to find the content of the Version.
+1. Use the Setting tab of the WDP page to find the content of the Version.
 
    ![23-wapVersion](../../images/whaleal-platform/15-administrator-whaleal/23-wap-version.png)
 

@@ -1,6 +1,6 @@
 # Version
 
-WAP provides a Version function to facilitate users to update the platform. Through this function, users can ensure that they are always using the latest version of the WAP platform.
+WDP provides a Version function to facilitate users to update the platform. Through this function, users can ensure that they are always using the latest version of the WDP platform.
 
 
 
@@ -13,7 +13,7 @@ WAP provides a Version function to facilitate users to update the platform. Thro
 
 
 
-## Steps to update WAP version
+## Steps to update WDP version
 
 1. Click check upgrade
 

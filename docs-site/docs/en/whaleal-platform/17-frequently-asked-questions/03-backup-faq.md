@@ -105,9 +105,9 @@ In this way, the data on the source side and the destination side will be incons
 
 
 
-#### 14. What are the recommended host quotas for deploying WAP with backup enabled？
+#### 14. What are the recommended host quotas for deploying WDP with backup enabled？
 
-for WAP Server
+for WDP Server
 
 ```
 OS：
@@ -116,7 +116,7 @@ Host Resources：
     8C 16GB Storage:500GB
 ```
 
-for APPDB Server(Used to store WAP data)
+for APPDB Server(Used to store WDP data)
 
 ```
 OS：

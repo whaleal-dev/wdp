@@ -43,7 +43,7 @@ When complete,W is installed.
 
 ### Configure the Whaleal connection to the Whaleal Application Database.
 
-On a server that is to run Whaleal, open `WAP/start.sh` with root privileges and configure the settings described here, as appropriate.
+On a server that is to run Whaleal, open `WDP/start.sh` with root privileges and configure the settings described here, as appropriate.
 
 Configure the following setting to provide the connection string Whaleal uses to connect to the database:
 
@@ -58,7 +58,7 @@ Specify the IP address for Whaleal's external access by configuring bind_ip.
 Issue the following command:
 
 ```
-sh WAP/start.sh
+sh WDP/start.sh
 ```
 
 

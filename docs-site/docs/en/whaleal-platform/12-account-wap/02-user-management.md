@@ -1,6 +1,6 @@
 # User Management
 
-User management, WAP user management can configure account permissions, modify passwords, delete users, etc.
+User management, WDP user management can configure account permissions, modify passwords, delete users, etc.
 
 ## Enter the user management page
 

@@ -8,7 +8,7 @@ To install Whaleal:
 
 2. Plan your installation according to the questions on this page.
 
-3. Provision servers that meet the Whaleal Platform System Requirements.
+3. Provision servers that meet the Whaleal Data Platform System Requirements.
 
 4. Install the Application Database and optional Backup Database.
 

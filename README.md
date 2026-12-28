@@ -1,12 +1,12 @@
-# Whaleal 文档站（wap）
+# WDP（Whaleal Data Platform）文档站
 
-本仓库维护 `https://docs.whaleal.com/wap/` 文档子站点，由 Docusaurus 构建并自动发布，以中文技术文档为主。
+本仓库维护 `https://docs.whaleal.com/wdp/` 文档子站点，由 Docusaurus 构建并自动发布，以中文技术文档为主。
 
 ## 站点入口
 
 - 文档中心：https://docs.whaleal.com
-- 中文手册：https://docs.whaleal.com/wap/docs/zh/
-- English Docs：https://docs.whaleal.com/wap/docs/en/
+- 中文手册：https://docs.whaleal.com/wdp/docs/zh/
+- English Docs：https://docs.whaleal.com/wdp/docs/en/
 - Whaleal 主站：https://www.whaleal.com
 - 控制台：https://console.whaleal.com
 
@@ -31,7 +31,7 @@ npm run typecheck
 npm run build
 ```
 
-构建输出写入 `docs-site/build/`（已在 `.gitignore` 中忽略）。推送 `main` 后由 `docs-pages.yml` 自动构建并发布到 `https://docs.whaleal.com/wap/`。
+构建输出写入 `docs-site/build/`（已在 `.gitignore` 中忽略）。推送 `main` 后由 `docs-pages.yml` 自动构建并发布到 `https://docs.whaleal.com/wdp/`。
 
 ## 许可
 

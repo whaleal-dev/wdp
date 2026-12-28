@@ -1,6 +1,6 @@
 # Configure Kubernetes
 
-Configure Kubernetes for the WAP platform. Add Kubernetes to create hosts and mongodb using Kubernetes.
+Configure Kubernetes for the WDP platform. Add Kubernetes to create hosts and mongodb using Kubernetes.
 
 ## View Kubernetes Configuration
 

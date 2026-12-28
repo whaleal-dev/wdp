@@ -1,7 +1,7 @@
 # 把 Docusaurus 文档站构建并发布到 GitHub Pages。
-# 公开地址：https://docs.whaleal.com/wap/
+# 公开地址：https://docs.whaleal.com/wdp/
 # 文档真源是 docs-site/docs/{zh,en}，由 Docusaurus 统一构建：
-#   中文 /wap/docs/zh/  ·  English /wap/docs/en/
+#   中文 /wdp/docs/zh/  ·  English /wdp/docs/en/
 name: Deploy Docs Pages
 
 on:
@@ -53,7 +53,7 @@ jobs:
         env:
           GITHUB_PAGES: "true"
           DOCS_SITE_URL: https://docs.whaleal.com
-          DOCS_SITE_BASE_URL: /wap/
+          DOCS_SITE_BASE_URL: /wdp/
         run: npm run build
 
       - name: Upload artifact

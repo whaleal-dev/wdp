@@ -6,7 +6,7 @@
 
 Check that the s3 link is configured correctly and has the appropriate permissions
 
-View WAP event group log error information
+View WDP event group log error information
 
 Check the MongoDB log (mongod.log) for any errors related to the backup process.
 

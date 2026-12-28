@@ -1,6 +1,6 @@
 # Integration with Prometheus
 
-WAP also supports seamless integration of monitoring indicators into Prometheus. Through WAP, users can easily collect, store and analyze key performance data and use this data to optimize system stability and efficiency.
+WDP also supports seamless integration of monitoring indicators into Prometheus. Through WDP, users can easily collect, store and analyze key performance data and use this data to optimize system stability and efficiency.
 
 
 

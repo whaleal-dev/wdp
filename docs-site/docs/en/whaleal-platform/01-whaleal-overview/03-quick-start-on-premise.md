@@ -2,7 +2,7 @@
 
 > This setup is not suitable for a production deployment.
 
-To evaluate WAP, you can install the WAP Application and WAP Application Database on a single host. This setup provides all the functionality of WAP monitoring and automation but provides no failover or high availability.
+To evaluate WDP, you can install the WDP Application and WDP Application Database on a single host. This setup provides all the functionality of WDP monitoring and automation but provides no failover or high availability.
 
 
 
@@ -10,7 +10,7 @@ To evaluate WAP, you can install the WAP Application and WAP Application Databas
 
 This test installation includes the following caveats:
 
-* It uses one mongod for the WAP Application database. In production, the database requires a dedicated replica set.
+* It uses one mongod for the WDP Application database. In production, the database requires a dedicated replica set.
 
 * It uses MongoDB Community Edition. MongoDB Community doesn't need additional libraries.
 
@@ -18,13 +18,13 @@ This test installation includes the following caveats:
 
 ## Procedure
 
-### Deploy WAP
+### Deploy WDP
 
-To install and configure an evaluation version of WAP on hosts running CentOS Linux release 7.9.2009:
+To install and configure an evaluation version of WDP on hosts running CentOS Linux release 7.9.2009:
 
-##### 1. Provision an WAP.
+##### 1. Provision an WDP.
 
-   Provision a host for WAP. This host must meet the following requirements:
+   Provision a host for WDP. This host must meet the following requirements:
 
    
 
@@ -92,7 +92,7 @@ sudo yum install -y mongodb-org
 
 ##### 4. Optional: Disable the mongod service.
 
-   WAP connects to its application database on port 27017. If the host on which you want to install the application database has a running mongod, disable that existing database.
+   WDP connects to its application database on port 27017. If the host on which you want to install the application database has a running mongod, disable that existing database.
 
    To disable the mongod service, invoke the following command:
 
@@ -102,7 +102,7 @@ sudo systemctl disable mongod
 
    
 
-##### 5. Create the WAP Application Database directory.
+##### 5. Create the WDP Application Database directory.
 
 ```powershell
 sudo mkdir /data/
@@ -152,7 +152,7 @@ chmod 400 /data/keyfile
 
    
 
-##### 8. Start the WAP Application Database mongod instance.
+##### 8. Start the WDP Application Database mongod instance.
 
 ```powershell
 sudo mongod -f /etc/mongod.conf
@@ -171,7 +171,7 @@ db.createUser({"user": "root", "pwd": "<password>", "roles": ["root"]})
 
    
 
-##### 10. Prepare WAP Package.
+##### 10. Prepare WDP Package.
 
 ```powershell
 WAP.tar.gz
@@ -180,7 +180,7 @@ WAP.tar.gz
 
 ​    
 
-##### 11. Start WAP service.
+##### 11. Start WDP service.
 
 ```powershell
 pkill -9 java
@@ -188,16 +188,16 @@ tar -zxvf WAP.tar.gz -C /opt/
 cd /opt/WAP
 ```
 
-Update the WAP config file `/opt/WAP/start.sh`:
+Update the WDP config file `/opt/WAP/start.sh`:
 
 ```powershell
 # Configure external access IP address
 bind_ip=<public IP>
-# Configure the WAP application database URL. Requires authorization to use the whaleal database
+# Configure the WDP application database URL. Requires authorization to use the whaleal database
 appDBUrl=mongodb://root:<password>@127.0.0.1:27017/admin
 ```
 
-Start WAP service
+Start WDP service
 
 ```powershell
 cd /opt/WAP
@@ -208,7 +208,7 @@ chmod +x start.sh
 
 
 
-##### 12. Open the WAP home page and Reset Password.
+##### 12. Open the WDP home page and Reset Password.
 
 ```powershell
 http://<public IP>

@@ -1,6 +1,6 @@
-# Enable CA Certificate Authentication for your WAP Project
+# Enable CA Certificate Authentication for your WDP Project
 
-WAP enables you to configure the Authentication Mechanisms that all clients, including the WAP Agents, use to connect to your MongoDB deployments. 
+WDP enables you to configure the Authentication Mechanisms that all clients, including the WDP Agents, use to connect to your MongoDB deployments. 
 
 MongoDB supports x.509 client and member certificate authentication for use with a secure TLS/SSL connection. 
 
@@ -14,7 +14,7 @@ A full description of [Transport Layer Security](https://en.wikipedia.org/wiki//
 
 These procedures describe how to configure and enable CA Certificate authentication when using Automation. 
 
-**Enable CA client certificate authentication for your WAP project**
+**Enable CA client certificate authentication for your WDP project**
 
 1. Click **MongoDB** in the left navigation bar
 

@@ -1,6 +1,6 @@
-# WAP
+# WDP
 
-This page contains answers to frequently asked questions about WAP.
+This page contains answers to frequently asked questions about WDP.
 
 #### 1. Use the latest version of prometheus to collect Datagram errors. Whether it is related to the version relationship ts=2024-04-08T03:51:34.306Z caller=refresh.go:90 level=error component= "" discovery manager scrape "" discovery=http config=wap-monitor msg= "" Unable to refresh target groups "" err= "" invalid character 'W'looking for beginning of value ""
 
@@ -53,7 +53,7 @@ After the first creation, you can go to the source MongoDB event group to check 
 
 
 
-#### 6. Use WAP marketplace to start platform services through mirroring, but the service process did not start successfully? Do I still need to deploy it manually?
+#### 6. Use WDP marketplace to start platform services through mirroring, but the service process did not start successfully? Do I still need to deploy it manually?
 
 The EC2 server cannot connect to the external network, causing the script not to run
 
@@ -98,9 +98,9 @@ Yes, you need to move it out of the old project before moving it to another proj
 
 
 
-#### 12. What types of deployment can I create in WAP?
+#### 12. What types of deployment can I create in WDP?
 
-Using WAP, you can configure all MongoDB deployment types: sharded clusters, replica sets, and standalones.
+Using WDP, you can configure all MongoDB deployment types: sharded clusters, replica sets, and standalones.
 
 
 
@@ -110,13 +110,13 @@ When the alert condition is configured and the alert is triggered, the alert inf
 
 
 
-#### 14. What MongoDB versions does WAP support?
+#### 14. What MongoDB versions does WDP support?
 
-WAP supports 98% of MongoDB on the market, and supports versions 5.0 to 7.0.
+WDP supports 98% of MongoDB on the market, and supports versions 5.0 to 7.0.
 
 
 
-#### 15. Does WAP support changes to the MongoDB cluster architecture?
+#### 15. Does WDP support changes to the MongoDB cluster architecture?
 
 Currently supported mongodb architecture changes include single-machine conversion to replica set, replica set conversion to sharding
 
@@ -146,7 +146,7 @@ Support, you can use the backup and restore function to synchronize data
 
 
 
-#### 20. What is the principle of horizontal expansion of WAP platform?
+#### 20. What is the principle of horizontal expansion of WDP platform?
 
 Horizontal expansion is to build multiple wap services. The agents managed by the same appdb can be hashed and assigned to different wap services to reduce the pressure on a single wap. When a wap service fails, other wap services are not affected. The affected agents will be re-hashed and assigned to healthy wap services.
 

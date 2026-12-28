@@ -1,8 +1,8 @@
-# Enable Username and Password Authentication for your WAP Project
+# Enable Username and Password Authentication for your WDP Project
 
 ### Overview
 
-WAP enables you to configure the Authentication Mechanisms that all clients, including the WAP Agents, use to connect to your MongoDB deployments. 
+WDP enables you to configure the Authentication Mechanisms that all clients, including the WDP Agents, use to connect to your MongoDB deployments. 
 
 MongoDB users can use usernames and passwords to authenticate themselves against a MongoDB database.
 
@@ -18,7 +18,7 @@ MongoDB users can use usernames and passwords to authenticate themselves against
 
 ### Considerations
 
-This tutorial describes how to enable Username and Password authentication for your WAP MongoDB deployment.
+This tutorial describes how to enable Username and Password authentication for your WDP MongoDB deployment.
 
 ### Procedure
 

@@ -34,7 +34,7 @@ When the cluster is in the Health state, we can restart the cluster through **Sh
 
 ![image-20240625153133435](../../images/whaleal-platform/05-manage-deployment/rename.png)
 
-If you want to change the cluster name displayed in WAP, click **rename** to change the cluster name, but only change the cluster name displayed in Whaleal.
+If you want to change the cluster name displayed in WDP, click **rename** to change the cluster name, but only change the cluster name displayed in Whaleal.
 
 ### Version Modify
 
@@ -44,15 +44,15 @@ Whaleal can upgrade and downgrade the managed clusters, but it cannot upgrade or
 
 #### note:
 
-Upload the relevant versions of the MongoDB service packages needed during the upgrade and downgrade process to the WAP in advance through Settings>MongoDB Packge in the navigation bar.
+Upload the relevant versions of the MongoDB service packages needed during the upgrade and downgrade process to the WDP in advance through Settings>MongoDB Packge in the navigation bar.
 
 #### Upgrade:
 
-Before upgrading, you need to upload the target MongoDB version and all versions involved in the upgrade process to WAP. The upgrade process is a step-by-step upgrade and cross-version upgrade is not allowed.
+Before upgrading, you need to upload the target MongoDB version and all versions involved in the upgrade process to WDP. The upgrade process is a step-by-step upgrade and cross-version upgrade is not allowed.
 
 #### Downgrade:
 
-Before downgrading, you need to upload the target MongoDB version and all versions involved in the upgrade process to WAP. The upgrade process is a step-by-step downgrade, and cross-version downgrade is not allowed.
+Before downgrading, you need to upload the target MongoDB version and all versions involved in the upgrade process to WDP. The upgrade process is a step-by-step downgrade, and cross-version downgrade is not allowed.
 
 ### LogRotaate Startegy
 

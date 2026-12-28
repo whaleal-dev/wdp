@@ -37,7 +37,7 @@ function HomepageHeader() {
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
         <Heading as="h1" className="hero__title">
-          Whaleal 文档中心
+          WDP · Whaleal Data Platform 文档中心
         </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <div className={styles.buttons}>
@@ -88,8 +88,8 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={siteConfig.title}
-      description="Whaleal 产品文档子站：数据平台安装部署、使用手册、消息平台与支持运维。">
-      <Head><title>Whaleal 文档中心</title></Head>
+      description="Whaleal Data Platform（WDP）文档子站：数据平台安装部署、使用手册、消息平台与支持运维。">
+      <Head><title>WDP · Whaleal Data Platform 文档中心</title></Head>
       <HomepageHeader />
       <main>
         <QuickNavigation />

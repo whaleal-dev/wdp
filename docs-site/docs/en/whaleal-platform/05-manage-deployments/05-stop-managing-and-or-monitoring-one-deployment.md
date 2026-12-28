@@ -14,7 +14,7 @@ If you do not want to use Whaleal to manage the cluster, you can remove the clus
 
      Click the **Clusters** view.
 
-2. On the card with the cluster, click **Remove from WAP**.
+2. On the card with the cluster, click **Remove from WDP**.
 
      ![removefromcluster](../../images/whaleal-platform/05-manage-deployment/remove-from-cluster.png)
 

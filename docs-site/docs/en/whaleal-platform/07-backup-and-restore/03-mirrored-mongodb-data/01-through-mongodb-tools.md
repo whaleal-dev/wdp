@@ -1,6 +1,6 @@
 # Mirrored MongoDB data through MongoDB tools
 
-When MongoDB needed data recovery due to some problems, there was a problem with the WAP platform and we couldn't recover through the platform. We can use the following methods to recover the data through human intervention.
+When MongoDB needed data recovery due to some problems, there was a problem with the WDP platform and we couldn't recover through the platform. We can use the following methods to recover the data through human intervention.
 
 
 

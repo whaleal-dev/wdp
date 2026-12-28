@@ -14,7 +14,7 @@
 
 5. Find **Whalal Platform** and subscribe.
 
-     ![WAP](../../../images/whaleal-platform/02-install-whaleal/wap.png)
+     ![WDP](../../../images/whaleal-platform/02-install-whaleal/wap.png)
 
 6. Click  **Continue  To Subscribe**
 
@@ -28,11 +28,11 @@
 
      ![waiting](../../../images/whaleal-platform/02-install-whaleal/completed.png)
 
-7. View subscription results in Manage subscriptions,when you see the WAP in the image below in Manage subscriptions, your subscription is successful.
+7. View subscription results in Manage subscriptions,when you see the WDP in the image below in Manage subscriptions, your subscription is successful.
 
      ![waiting](../../../images/whaleal-platform/02-install-whaleal/wap2.png)
 
-### Whaleal Platform Agent
+### Whaleal Data Platform Agent
 
 1. Log in to the AWS console.
 
@@ -44,25 +44,25 @@
 
 5. Find **Whalal Platform Agent** and subscribe.
 
-     ![WAP](../../../images/whaleal-platform/02-install-whaleal/whaleal-platform-agent.png)
+     ![WDP](../../../images/whaleal-platform/02-install-whaleal/whaleal-platform-agent.png)
 
 6. Click  **Continue  To Subscribe**
 
-     ![WAP](../../../images/whaleal-platform/02-install-whaleal/agent-sbuscribe.png)Wait for the progress below to load
+     ![WDP](../../../images/whaleal-platform/02-install-whaleal/agent-sbuscribe.png)Wait for the progress below to load
 
      ![waiting](../../../images/whaleal-platform/02-install-whaleal/agent-waiting.png)Loading completed
 
      ![waiting](../../../images/whaleal-platform/02-install-whaleal/agent-completed.png)
 
-7. View subscription results in Manage subscriptions,when you see the WAP in the image below in Manage subscriptions, your subscription is successful.
+7. View subscription results in Manage subscriptions,when you see the WDP in the image below in Manage subscriptions, your subscription is successful.
 
      ![waiting](../../../images/whaleal-platform/02-install-whaleal/agent.png)
 
-## Install appdb for WAP service
+## Install appdb for WDP service
 
-Before building the appdb for the WAP service, refer to the [Installation](../02-hardware-and-software-requirements.md) Checklist to set the minimum instance parameter configuration.
+Before building the appdb for the WDP service, refer to the [Installation](../02-hardware-and-software-requirements.md) Checklist to set the minimum instance parameter configuration.
 
-1. Start the instance through the subscribed Whaleal Platform Agent in Manage subscriptions and click **lunch new instance** below the subscription.
+1. Start the instance through the subscribed Whaleal Data Platform Agent in Manage subscriptions and click **lunch new instance** below the subscription.
 
      ![lunchinstance](../../../images/whaleal-platform/02-install-whaleal/lunch-instance.png)
 
@@ -80,7 +80,7 @@ Before building the appdb for the WAP service, refer to the [Installation](../02
 
 8. Access the instance and use the script in the instance to start appdb.
 
-     There is a QuickStart_MongoDB.sh script in the /opt directory of the instance. You can directly execute the script to start a   mongodb, or use the self-built method to start the mongodb service as the WAP appdb. No matter which method is used to   start, ensure that the starting user has sufficient read and write permissions.
+     There is a QuickStart_MongoDB.sh script in the /opt directory of the instance. You can directly execute the script to start a   mongodb, or use the self-built method to start the mongodb service as the WDP appdb. No matter which method is used to   start, ensure that the starting user has sufficient read and write permissions.
 
      After starting the script, the following output will be displayed. The content in the red box below is saved locally to prevent   loss.
 
@@ -90,11 +90,11 @@ Before building the appdb for the WAP service, refer to the [Installation](../02
 
      ![lunchinstance](../../../images/whaleal-platform/02-install-whaleal/auth.png)
 
-## Install WAP
+## Install WDP
 
-Before building  WAP service, refer to the [Installation](../02-hardware-and-software-requirements.md) Checklist to set the minimum instance parameter configuration.
+Before building  WDP service, refer to the [Installation](../02-hardware-and-software-requirements.md) Checklist to set the minimum instance parameter configuration.
 
-1. Under Manage subscriptions, find **Instance new Instance** under Whaleal Platform
+1. Under Manage subscriptions, find **Instance new Instance** under Whaleal Data Platform
 
      ![lunchinstance](../../../images/whaleal-platform/02-install-whaleal/waplunch.png)
 
@@ -110,9 +110,9 @@ Before building  WAP service, refer to the [Installation](../02-hardware-and-sof
 
 7. Click **lunch** to start the instance.
 
-## Configuring WAP
+## Configuring WDP
 
-1. Access its public IP directly in the browser,visit the WAP guide page to configure WAP.
+1. Access its public IP directly in the browser,visit the WDP guide page to configure WDP.
 
      ![lunchinstance](../../../images/whaleal-platform/02-install-whaleal/yd-page-1.png)
 
@@ -136,12 +136,12 @@ Before building  WAP service, refer to the [Installation](../02-hardware-and-sof
 
 6. Click the **Finish**
 
-7. First login WAP.
+7. First login WDP.
 
     1. The first login the default user name is "admin" and the default password is "password".
 
     2. Change default password after login.
 
-8. Login to WAP service.
+8. Login to WDP service.
 
      ![lunchinstance](../../../images/whaleal-platform/02-install-whaleal/success.png)

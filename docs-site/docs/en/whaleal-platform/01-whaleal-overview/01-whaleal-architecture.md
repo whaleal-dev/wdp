@@ -1,12 +1,12 @@
 # Whaleal Architecture
 
-Whaleal Platform (WAP) is an intelligent operation, maintenance and hosting platform that provides real-time monitoring and management of your MongoDB services.
+Whaleal Data Platform (WDP) is an intelligent operation, maintenance and hosting platform that provides real-time monitoring and management of your MongoDB services.
 
 ![01-WhalealArchitecture](../../images/whaleal-platform/01-whaleal-overview/01-whaleal-architecture/01-whaleal-architecture.png)
 
-As an open source MongoDB database monitoring solution, WAP provides instant troubleshooting and diagnostic capabilities to ensure the continued stable operation of your MongoDB database and increase productivity. At the same time, WAP also supports automatic backup and recovery, providing you with comprehensive data protection to ensure data security and reliability.
+As an open source MongoDB database monitoring solution, WDP provides instant troubleshooting and diagnostic capabilities to ensure the continued stable operation of your MongoDB database and increase productivity. At the same time, WDP also supports automatic backup and recovery, providing you with comprehensive data protection to ensure data security and reliability.
 
-By choosing WAP, you will experience the convenience and efficiency of intelligent operation and maintenance.
+By choosing WDP, you will experience the convenience and efficiency of intelligent operation and maintenance.
 
 
 

@@ -13,7 +13,7 @@ With access control enabled, clients must authenticate to the MongoDB process as
 
 ![ManageMongoDBUsersandRoles](../../../images/whaleal-platform/08-security/manage-mongodb-user-sand-roles.png)
 
-WAP currently does not support deleting mongodb users or modifying mongodb user information
+WDP currently does not support deleting mongodb users or modifying mongodb user information
 
 wapAdamin user is the agent management user and will be created by default
 

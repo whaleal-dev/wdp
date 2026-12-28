@@ -13,7 +13,7 @@ Version upgrades and downgrades cannot be performed across versions, and can onl
 
 Check the MongoDB log (mongod.log) for any errors.
 
-View WAP event group log error information
+View WDP event group log error information
 
 
 

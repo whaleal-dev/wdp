@@ -2,7 +2,7 @@
 
 This section describes the hardware, software, and networking requirements for the hosts that run the Whaleal components.
 
-Before installing Whaleal Platform (WAP), you need to review the following materials:
+Before installing Whaleal Data Platform (WDP), you need to review the following materials:
 - Server Requirement
 - Agent Requirement
 
@@ -10,14 +10,14 @@ Before installing Whaleal Platform (WAP), you need to review the following mater
 
 #### Hardware Requirement
 
-All hosts that install the following Whaleal Platform (WAP) components must meet RAM and Disk requirements:
+All hosts that install the following Whaleal Data Platform (WDP) components must meet RAM and Disk requirements:
 
-* Whaleal Platform Application
-* Whaleal Platform Application Databases
+* Whaleal Data Platform Application
+* Whaleal Data Platform Application Databases
 
-**Whaleal Platform Application Hardware Requirement**
+**Whaleal Data Platform Application Hardware Requirement**
 
-All hosts deploying Whaleal Platform Application must meet the following hardware requirements:
+All hosts deploying Whaleal Data Platform Application must meet the following hardware requirements:
 
 | Number of Monitored Nodes | CPU                  | Memory               | Disk                 |
 | ------------------------- | -------------------- | -------------------- | -------------------- |
@@ -25,9 +25,9 @@ All hosts deploying Whaleal Platform Application must meet the following hardwar
 | 200                       | 16+                  | 16GB+                | 500GB + logs storage |
 | 200+                      | Contact Whaleal Team | Contact Whaleal Team | Contact Whaleal Team |
 
-**Whaleal Platform Application Database Hardware Requirement**
+**Whaleal Data Platform Application Database Hardware Requirement**
 
-All hosts deploying Whaleal Platform Application Database must meet the following hardware requirements:
+All hosts deploying Whaleal Data Platform Application Database must meet the following hardware requirements:
 
 | Number of Monitored Nodes | CPU                  | Memory               | Disk                 |
 | ------------------------- | -------------------- | -------------------- | -------------------- |
@@ -51,7 +51,7 @@ All hosts deploying Whaleal Platform Application Database must meet the followin
 
 **Operating System Compatibility**
 
-Whaleal Platform Application must be deployed on a 64-bit operating system.
+Whaleal Data Platform Application must be deployed on a 64-bit operating system.
 
 | Operating System         | Version       |
 | ------------------------ | ------------- |
@@ -62,37 +62,37 @@ Whaleal Platform Application must be deployed on a 64-bit operating system.
 
 **TCP Connection Requirement**
 
-All Whaleal Platform Application services must be able to communicate properly with the following services:
+All Whaleal Data Platform Application services must be able to communicate properly with the following services:
 
-* Whaleal Platform Application Database
-* Whaleal Platform Application Agent Monitor MongoDB
+* Whaleal Data Platform Application Database
+* Whaleal Data Platform Application Agent Monitor MongoDB
 
 **Hosts**
 
-To facilitate easier usage, it is recommended to configure the hostname of the server where the Whaleal Platform Application is located
+To facilitate easier usage, it is recommended to configure the hostname of the server where the Whaleal Data Platform Application is located
 
 **Port**
 
-Whaleal Platform Application must meet the following basic requirements:
+Whaleal Data Platform Application must meet the following basic requirements:
 
-* Users and Whaleal Platform Application Agent must be able to access via HTTP/HTTPS requests
-* Whaleal Platform Application must be able to access Whaleal Platform Application Database
-* All Whaleal Platform Application and Whaleal Platform Application Agent must be able to access the monitored MongoDB services
-* Whaleal Platform Application must be able to send messages to users via email, SMS, and DingTalk
+* Users and Whaleal Data Platform Application Agent must be able to access via HTTP/HTTPS requests
+* Whaleal Data Platform Application must be able to access Whaleal Data Platform Application Database
+* All Whaleal Data Platform Application and Whaleal Data Platform Application Agent must be able to access the monitored MongoDB services
+* Whaleal Data Platform Application must be able to send messages to users via email, SMS, and DingTalk
 
-Therefore, Whaleal Platform Application must have the following ports open:
+Therefore, Whaleal Data Platform Application must have the following ports open:
 
 | Service   | Default Port | Transport | Direction | Description                  |
 | --------- | ------------ | --------- | --------- | ---------------------------- |
-| HTTP      | 8080         | TCP       | Inbound   | WAP application service port |
-| Boot Page | 9599         | TCP       | Inbound   | WAP login page port          |
-| Web       | 80           | TCP       | Inbound   | WAP Web Port                 |
+| HTTP      | 8080         | TCP       | Inbound   | WDP application service port |
+| Boot Page | 9599         | TCP       | Inbound   | WDP login page port          |
+| Web       | 80           | TCP       | Inbound   | WDP Web Port                 |
 
 > For custom ports, please open the specified ports.
 
 **Ports on Host**
 
-Whaleal Platform Application can complete most operations, but some processes require administrator access to the Whaleal Platform Application host to complete. Therefore, the following port must be open:
+Whaleal Data Platform Application can complete most operations, but some processes require administrator access to the Whaleal Data Platform Application host to complete. Therefore, the following port must be open:
 
 | Service | Default Port | Transport | Direction | Description                                 |
 | ------- | ------------ | --------- | --------- | ------------------------------------------- |
@@ -102,13 +102,13 @@ Whaleal Platform Application can complete most operations, but some processes re
 
 #### Hardware Requirement
 
-All hosts that install the following Whaleal Platform (WAP) components must meet RAM and Disk requirements:
+All hosts that install the following Whaleal Data Platform (WDP) components must meet RAM and Disk requirements:
 
-* Whaleal Platform Application Agent
+* Whaleal Data Platform Application Agent
 
-**Whaleal Platform Application Agent Hardware Requirement**
+**Whaleal Data Platform Application Agent Hardware Requirement**
 
-All hosts deploying Whaleal Platform Application Agent must meet the following hardware requirements:
+All hosts deploying Whaleal Data Platform Application Agent must meet the following hardware requirements:
 
 | Number of Managed/Monitored Nodes | CPU                  | Memory               | Disk                 |
 | --------------------------------- | -------------------- | -------------------- | -------------------- |
@@ -127,7 +127,7 @@ All hosts deploying Whaleal Platform Application Agent must meet the following h
 
 **Operating System Compatibility**
 
-Whaleal Platform Application Agent must be deployed on a 64-bit operating system.
+Whaleal Data Platform Application Agent must be deployed on a 64-bit operating system.
 
 | Operating System         | Version       |
 | ------------------------ | ------------- |
@@ -138,14 +138,14 @@ Whaleal Platform Application Agent must be deployed on a 64-bit operating system
 
 **TCP Connection Requirement**
 
-All Whaleal Platform Application services must be able to communicate properly with the following services:
+All Whaleal Data Platform Application services must be able to communicate properly with the following services:
 
-* Whaleal Platform Application Database
-* Whaleal Platform Application Agent Monitor MongoDB
+* Whaleal Data Platform Application Database
+* Whaleal Data Platform Application Agent Monitor MongoDB
 
 **Ports on Host**
 
-Whaleal Platform Application Agent can complete most operations, but some processes require administrator access to the Whaleal Platform Application host to complete. Therefore, the following port must be open:
+Whaleal Data Platform Application Agent can complete most operations, but some processes require administrator access to the Whaleal Data Platform Application host to complete. Therefore, the following port must be open:
 
 | Service | Default Port | Transport | Direction | Description |
 | ------- | ------------ | --------- | --------- | ----------- |

@@ -2,9 +2,9 @@
 
 ## Installation Requirements
 
-Before installing Whaleal Platform (WAP), you must ensure that the Service and Agent meet the necessary software, hardware, network, and port requirements.
+Before installing Whaleal Data Platform (WDP), you must ensure that the Service and Agent meet the necessary software, hardware, network, and port requirements.
 
-### Whaleal Platform
+### Whaleal Data Platform
 
 #### Hardware Requirements
 
@@ -69,25 +69,25 @@ Before installing Whaleal Platform (WAP), you must ensure that the Service and A
 
 **TCP**
 
-Ensure that all Whaleal Platform Application services can communicate effectively over TCP/IP.
+Ensure that all Whaleal Data Platform Application services can communicate effectively over TCP/IP.
 
-* Whaleal Platform Application Database
-* Whaleal Platform Application Agent Monitor MongoDB
+* Whaleal Data Platform Application Database
+* Whaleal Data Platform Application Agent Monitor MongoDB
 
 **Hosts**
 
-To ensure plug-and-play functionality, the Whaleal Platform Server requires the external IP to be open.
+To ensure plug-and-play functionality, the Whaleal Data Platform Server requires the external IP to be open.
 
 **Port**
 
-The Whaleal Platform Application must meet the following basic requirements:
+The Whaleal Data Platform Application must meet the following basic requirements:
 
-* Users and the Whaleal Platform Application Agent must be able to access via HTTP/HTTPS requests.
-* The Whaleal Platform Application must be able to access the Whaleal Platform Application Database.
-* All Whaleal Platform Applications and Whaleal Platform Application Agents must be able to access the monitored and managed MongoDB services.
-* The Whaleal Platform Application must be able to send information to users via email, DingTalk, Feishu, Webhook.
+* Users and the Whaleal Data Platform Application Agent must be able to access via HTTP/HTTPS requests.
+* The Whaleal Data Platform Application must be able to access the Whaleal Data Platform Application Database.
+* All Whaleal Data Platform Applications and Whaleal Data Platform Application Agents must be able to access the monitored and managed MongoDB services.
+* The Whaleal Data Platform Application must be able to send information to users via email, DingTalk, Feishu, Webhook.
 
-The Whaleal Platform Application must open the following ports:
+The Whaleal Data Platform Application must open the following ports:
 
 <table>
   <tr>
@@ -103,7 +103,7 @@ The Whaleal Platform Application must open the following ports:
     <td>Inbound</td>
   </tr>
   <tr>
-    <td>Whaleal Platform</td>
+    <td>Whaleal Data Platform</td>
     <td>80</td>
     <td>TCP</td>
     <td>Inbound</td>
@@ -132,7 +132,7 @@ If a custom port is needed, please open the custom port.
 
 **Port at host**
 
-The Whaleal Platform Application can complete most operations, but some processes require administrator access to the Whaleal Platform Application host. The following ports must be open:
+The Whaleal Data Platform Application can complete most operations, but some processes require administrator access to the Whaleal Data Platform Application host. The following ports must be open:
 
 <table>
   <tr>
@@ -149,7 +149,7 @@ The Whaleal Platform Application can complete most operations, but some processe
   </tr>
 </table>
 
-### Whaleal Platform Database
+### Whaleal Data Platform Database
 
 #### Hardware Requirements
 
@@ -273,10 +273,10 @@ Minimum: 2 cores, 4GB RAM
 
 **Port**
 
-The Whaleal Platform Application Agent must meet the following basic requirements:\
+The Whaleal Data Platform Application Agent must meet the following basic requirements:\
 
-* Users and the Whaleal Platform Application must be able to access the server and MongoDB.
-* Therefore, the Whaleal Platform Application must open the following ports:
+* Users and the Whaleal Data Platform Application must be able to access the server and MongoDB.
+* Therefore, the Whaleal Data Platform Application must open the following ports:
 
 <table>
   <tr>
@@ -297,7 +297,7 @@ If a custom port is needed, please open the custom port.
 
 **Port at host**
 
-The Whaleal Platform Application Agent can complete most operations, but some processes require administrator access to the Whaleal Platform Application host. The following ports must be open:
+The Whaleal Data Platform Application Agent can complete most operations, but some processes require administrator access to the Whaleal Data Platform Application host. The following ports must be open:
 
 <table>
   <tr>
@@ -403,10 +403,10 @@ DDT can complete most operations, but some processes require administrator acces
 
 ## Installation Deployment
 
-### Subscribe to Whaleal Platform Agent
+### Subscribe to Whaleal Data Platform Agent
 
 #### Subscription Service
-Search for Whaleal Platform Agent in the AWS Marketplace
+Search for Whaleal Data Platform Agent in the AWS Marketplace
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/01-subscription-service.png)
 
@@ -469,11 +469,11 @@ Navigate to /opt/ and execute “QuickStart_MongoDB.sh” to quickly start the A
 
 Record the server IP and MongoDB username and password.
 
-### Subscribe to Whaleal Platform Server
+### Subscribe to Whaleal Data Platform Server
 
 #### Subscribe to the service
 
-Search for Whaleal Platform in the AWS Marketplace
+Search for Whaleal Data Platform in the AWS Marketplace
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/14-search-aws-marketplace-products.png)
 
@@ -527,9 +527,9 @@ Minimum requirement: 500GB
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/25-configure-storage.png)
 
-#### Whaleal Platform Server Deployment
+#### Whaleal Data Platform Server Deployment
 
-Confirm that the boot services are starting on the Whaleal Platform servernginx service
+Confirm that the boot services are starting on the Whaleal Data Platform servernginx service
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/26-linux-nginx.png)
 
@@ -537,12 +537,12 @@ Java Service
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/27-linux-java.png)
 
-Enter the Whaleal Platform URL in your browser
+Enter the Whaleal Data Platform URL in your browser
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/28-wap-welcome.png)
 
 Click "Next Step" to proceed to the next step
-Check whether the server hardware specifications meet the requirements of the Whaleal Platform
+Check whether the server hardware specifications meet the requirements of the Whaleal Data Platform
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/29-wap-check-of-requisites.png)
 
@@ -550,11 +550,11 @@ Configure the MongoDB service as outlined in "Appdb MongoDB service deployment"
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/30-configure-mongodb-connection.png)
 
-Configure the connection for accessing the Whaleal Platform, which can be an IP address or domain name.
+Configure the connection for accessing the Whaleal Data Platform, which can be an IP address or domain name.
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/31-wap-configure-web-url.png)
 
-Click "Launch" to deploy the Whaleal Platform service.
+Click "Launch" to deploy the Whaleal Data Platform service.
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/32-launch-wap.png)
 
@@ -578,7 +578,7 @@ Display the home page upon successful login
 
 #### Instance deployment
 
-Create an instance in the subscribed Whaleal Platform Agent
+Create an instance in the subscribed Whaleal Data Platform Agent
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/37-manage-subscriptions.png)
 
@@ -614,7 +614,7 @@ Configure "parameters.properties" in the /opt/agent directory on the Agent serve
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/44-linux-pwd.png)
 
-Modify the configuration file URL, placing the Whaleal Platform URL connection after "foreign_url=" and adding port "8080"
+Modify the configuration file URL, placing the Whaleal Data Platform URL connection after "foreign_url=" and adding port "8080"
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/45-linux-parameters-properties.png)
 
@@ -622,7 +622,7 @@ Check Agent statussystemctl status whaleal_agent
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/46-linux-whaleal-agent.png)
 
-All Agent services are stored in the public project of the Whaleal Platform after deployment
+All Agent services are stored in the public project of the Whaleal Data Platform after deployment
 
 ![img](../../images/whaleal-platform/01-whaleal-overview/04-quick-start-marketplace/47-wap-project-list.png)
 

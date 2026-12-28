@@ -1,6 +1,6 @@
 # MongoDB Package
 
-Mongodb installation package management. To build Mongodb using the WAP platform, you need to manually upload the Mongodb media package on this page. Only when the corresponding version is uploaded can it be deployed.
+Mongodb installation package management. To build Mongodb using the WDP platform, you need to manually upload the Mongodb media package on this page. Only when the corresponding version is uploaded can it be deployed.
 
 
 

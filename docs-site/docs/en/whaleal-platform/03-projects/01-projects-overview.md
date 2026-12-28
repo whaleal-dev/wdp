@@ -1,6 +1,6 @@
 # Projects
 
-In WAP, MongoDB deployments are associated with projects.
+In WDP, MongoDB deployments are associated with projects.
 
 Each project has its own Monitoring, Backup and Automations associated with the project.
 
@@ -17,7 +17,7 @@ You can also use multiple projects and agents if you want to separately monitor 
 > **IMPORTANT**
 >
 > * To create a Project, you must proactively add users to the Project.
-> * When you create a project, WAP automatically assigns a set of default alert configurations to the project.
+> * When you create a project, WDP automatically assigns a set of default alert configurations to the project.
 
 
 

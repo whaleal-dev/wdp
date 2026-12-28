@@ -19,7 +19,7 @@ Run the following command to view the agent status:
 ```
 > systemctl status whaleal_agent
 
-● whaleal_agent.service - Start Whaleal Platform Agent Service
+● whaleal_agent.service - Start Whaleal Data Platform Agent Service
    Loaded: loaded (/etc/systemd/system/whaleal_agent.service; enabled; vendor preset: disabled)
    Active: active (running) since 一 2024-07-01 05:46:14 UTC; 1h 12min ago
  Main PID: 7879 (java)
