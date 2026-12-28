@@ -177,14 +177,6 @@ const sidebars: SidebarsConfig = {
       },
       {
         "type": "category",
-        "label": "Cloud Warn Usage",
-        "collapsed": true,
-        "items": [
-          "zh/cloud-warn-usage/readme"
-        ]
-      },
-      {
-        "type": "category",
         "label": "补充文档",
         "collapsed": true,
         "items": [
