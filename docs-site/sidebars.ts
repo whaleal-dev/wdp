@@ -147,17 +147,17 @@ const sidebars: SidebarsConfig = {
             "label": "快速开始",
             "collapsed": true,
             "items": [
-              "zh/whaleal-jinmu-message-sender/quick-start-platform",
-              "zh/whaleal-jinmu-message-sender/quick-start-api"
+              "zh/whaleal-messaging/quick-start-platform",
+              "zh/whaleal-messaging/quick-start-api"
             ]
           },
-          "zh/whaleal-jinmu-message-sender/platform-usage",
-          "zh/whaleal-jinmu-message-sender/video-tutorial",
-          "zh/whaleal-jinmu-message-sender/api",
-          "zh/whaleal-jinmu-message-sender/sender-id",
-          "zh/whaleal-jinmu-message-sender/buyNum",
-          "zh/whaleal-jinmu-message-sender/question-answer",
-          "zh/whaleal-jinmu-message-sender/home-page"
+          "zh/whaleal-messaging/platform-usage",
+          "zh/whaleal-messaging/video-tutorial",
+          "zh/whaleal-messaging/api",
+          "zh/whaleal-messaging/sender-id",
+          "zh/whaleal-messaging/buyNum",
+          "zh/whaleal-messaging/question-answer",
+          "zh/whaleal-messaging/home-page"
         ]
       },
       {

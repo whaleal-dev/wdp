@@ -22,7 +22,7 @@ const quickRoutes = [
   {
     title: 'Whaleal Messaging',
     description: '平台发信与 API 发信快速开始。',
-    to: '/docs/zh/whaleal-jinmu-message-sender/quick-start-platform',
+    to: '/docs/zh/whaleal-messaging/quick-start-platform',
   },
   {
     title: 'Whaleal Support',

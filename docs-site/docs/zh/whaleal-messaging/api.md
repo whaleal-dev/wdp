@@ -98,7 +98,7 @@ GSM 扩展表中的常见字符如下，每个占 **2 个 GSM 单元**：
 {
   "baseKey": "YOUR_BASE_KEY",
   "secret": "YOUR_SECRET",
-  "from": "jinmu",
+  "from": "whaleal",
   "msg": "验证码：123456\n5分钟内有效。",
   "to": "861XXXXXXXXXX",
   "type": "unicode"
@@ -160,7 +160,7 @@ Content-Type: application/json
 {
   "baseKey": "YOUR_BASE_KEY",
   "secret": "YOUR_SECRET",
-  "from": "jinmu",
+  "from": "whaleal",
   "msg": "发送演示",
   "to": "861XXXXXXXXXX",
   "type": "unicode"
@@ -179,7 +179,7 @@ curl "https://console.whaleal.com" \
   --data '{
     "baseKey": "YOUR_BASE_KEY",
     "secret": "YOUR_SECRET",
-    "from": "jinmu",
+    "from": "whaleal",
     "msg": "发送演示",
     "to": "861XXXXXXXXXX",
     "type": "unicode"
@@ -218,7 +218,7 @@ public static void main(String[] args) throws Exception {
     String baseKey = "YOUR_BASE_KEY";
     String secret = "YOUR_SECRET";
     String type = "unicode";
-    String from = "jinmu";
+    String from = "whaleal";
     String msg = "发送演示";
     String to = "861XXXXXXXXXX";
     JSONObject object = send(baseKey, secret, type, from, msg, to);
@@ -265,7 +265,7 @@ Content-Type: application/x-www-form-urlencoded
 | :--- | :--- | :--- |
 | `baseKey` | Whaleal 团队提供的 Key | `YOUR_BASE_KEY` |
 | `secret` | 与 `baseKey` 对应的密钥 | `YOUR_SECRET` |
-| `from` | 发信人标识，填写账户允许使用的值 | `jinmu` |
+| `from` | 发信人标识，填写账户允许使用的值 | `whaleal` |
 | `msg` | 短信正文 | `发送演示` |
 | `to` | 接收号码，包含国家或地区区号 | `861XXXXXXXXXX` |
 | `type` | 短信编码类型，中文内容填写 `unicode`；选择方法参见第 1.4 节 | `unicode` |
@@ -282,7 +282,7 @@ Content-Type: application/x-www-form-urlencoded
 curl "https://console.whaleal.com" \
   --data-urlencode "baseKey=YOUR_BASE_KEY" \
   --data-urlencode "secret=YOUR_SECRET" \
-  --data-urlencode "from=jinmu" \
+  --data-urlencode "from=whaleal" \
   --data-urlencode "msg=发送演示" \
   --data-urlencode "to=861XXXXXXXXXX" \
   --data-urlencode "type=unicode"
@@ -323,7 +323,7 @@ public static void main(String[] args) throws Exception {
     String baseKey = "YOUR_BASE_KEY";
     String secret = "YOUR_SECRET";
     String type = "unicode";
-    String from = "jinmu";
+    String from = "whaleal";
     String msg = "发送演示";
     String to = "861XXXXXXXXXX";
     JSONObject object = send(baseKey, secret, type, from, msg, to);
@@ -395,7 +395,7 @@ GET 请求通过 URL 查询参数传递数据；本文的 POST 示例使用表�
 ```bash
 curl "https://console.whaleal.com" \
   --data-urlencode "baseKey=YOUR_BASE_KEY" \
-  --data-urlencode "from=jinmu" \
+  --data-urlencode "from=whaleal" \
   --data-urlencode "msg=发送演示" \
   --data-urlencode "to=861XXXXXXXXXX" \
   --data-urlencode "type=unicode" \
@@ -434,7 +434,7 @@ curl "https://console.whaleal.com" \
 public static void main(String[] args) throws Exception {
     String baseKey = "YOUR_BASE_KEY";
     String type = "unicode";
-    String from = "jinmu";
+    String from = "whaleal";
     String msg = "发送演示";
     String to = "861XXXXXXXXXX";
     String callback = "https://example.com/webhooks/sms";
